@@ -1,0 +1,990 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 70;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB51A68108700A75B9A /* Images.xcassets */; };
+		266717B1D55829BD2A76260F /* BackgroundAudioRecorder.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED944C5F4CE27E72F27DF828 /* BackgroundAudioRecorder.swift */; };
+		3E461D99554A48A4959DE609 /* SplashScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = AA286B85B6C04FC6940260E9 /* SplashScreen.storyboard */; };
+		42DF02A36C56A27465A722D4 /* KeyboardViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A22A1887B4551F99157A4265 /* KeyboardViewController.swift */; };
+		4B049409E866C8DB51F21543 /* AivoKeyboard.appex in Embed App Extensions */ = {isa = PBXBuildFile; fileRef = 81DA263E713BAC8B9CC3E045 /* AivoKeyboard.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		613E1FFE2F33B5EB00873389 /* aivo_pro_monthly.storekit in Resources */ = {isa = PBXBuildFile; fileRef = 613E1FFD2F33B5EB00873389 /* aivo_pro_monthly.storekit */; };
+		613E1FFF2F33B5EB00873389 /* aivo_pro_monthly.storekit in Resources */ = {isa = PBXBuildFile; fileRef = 613E1FFD2F33B5EB00873389 /* aivo_pro_monthly.storekit */; };
+		613E20182F3781E900873389 /* ActionQueueManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 613E20162F3781E900873389 /* ActionQueueManager.swift */; };
+		613E20192F3781E900873389 /* DarwinNotificationCenter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 613E20172F3781E900873389 /* DarwinNotificationCenter.swift */; };
+		613E201C2F3781FC00873389 /* DarwinNotificationCenter 2.swift in Sources */ = {isa = PBXBuildFile; fileRef = 613E201B2F3781FC00873389 /* DarwinNotificationCenter 2.swift */; };
+		613E201D2F3781FC00873389 /* ActionQueue.swift in Sources */ = {isa = PBXBuildFile; fileRef = 613E201A2F3781FC00873389 /* ActionQueue.swift */; };
+		613E201F2F378E1100873389 /* NativeTranscriptionClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 613E201E2F378E1100873389 /* NativeTranscriptionClient.swift */; };
+		61D3C7412F3229EF0075CA67 /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 61D3C7402F3229EF0075CA67 /* WidgetKit.framework */; };
+		61D3C7432F3229EF0075CA67 /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 61D3C7422F3229EF0075CA67 /* SwiftUI.framework */; };
+		61D3C7522F3229F00075CA67 /* AivoLiveActivityExtension.appex in Embed App Extensions */ = {isa = PBXBuildFile; fileRef = 61D3C73F2F3229EF0075CA67 /* AivoLiveActivityExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		61D3C75D2F3230820075CA67 /* AivoLiveActivityAttributes.swift in Sources */ = {isa = PBXBuildFile; fileRef = 61D3C75A2F3230820075CA67 /* AivoLiveActivityAttributes.swift */; };
+		61D3C75E2F3230820075CA67 /* LiveActivityController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 61D3C75C2F3230820075CA67 /* LiveActivityController.swift */; };
+		61D3C75F2F3230820075CA67 /* LiveActivityController.m in Sources */ = {isa = PBXBuildFile; fileRef = 61D3C75B2F3230820075CA67 /* LiveActivityController.m */; };
+		6F322A485402566961E7F1C8 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = DC4139EFD422793233B738EC /* PrivacyInfo.xcprivacy */; };
+		APPMIN001 /* AppMinimize.swift in Sources */ = {isa = PBXBuildFile; fileRef = APPMIN002 /* AppMinimize.swift */; };
+		APPMIN003 /* AppMinimize.m in Sources */ = {isa = PBXBuildFile; fileRef = APPMIN004 /* AppMinimize.m */; };
+		B3AF7E758C1E06B64A92989B /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = BB4860967DBAAADF6C232CD8 /* Foundation.framework */; };
+		B84DFFC296CB6AA11D6B50C5 /* BackgroundAudioRecorder.m in Sources */ = {isa = PBXBuildFile; fileRef = 3A28988D272A81EF8A65DE69 /* BackgroundAudioRecorder.m */; };
+		BB2F792D24A3F905000567C9 /* Expo.plist in Resources */ = {isa = PBXBuildFile; fileRef = BB2F792C24A3F905000567C9 /* Expo.plist */; };
+		BE7781A8DE2423CAD6D6E07B /* ExpoModulesProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 948DB05CCED24E9254A1E692 /* ExpoModulesProvider.swift */; };
+		D7A0488EBC818823B8D9BB8D /* libPods-Aivo.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 514AEF564F14E3E155B1E901 /* libPods-Aivo.a */; };
+		DB58AD68DC8FC52A5F2D0FD5 /* SharedDefaultsModule.m in Sources */ = {isa = PBXBuildFile; fileRef = 733BB3A7F662FF37156DD57A /* SharedDefaultsModule.m */; };
+		F11748422D0307B40044C1D9 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = F11748412D0307B40044C1D9 /* AppDelegate.swift */; };
+		F3D2CD6274BAF796F43FB6B6 /* SharedDefaultsModule.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B2E33A608645A44D966BBA7 /* SharedDefaultsModule.swift */; };
+		SAFEKVC004 /* SafeKVC.m in Sources */ = {isa = PBXBuildFile; fileRef = SAFEKVC002 /* SafeKVC.m */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		61D3C7502F3229F00075CA67 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 83CBB9F71A601CBA00E9B192 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 61D3C73E2F3229EF0075CA67;
+			remoteInfo = AivoLiveActivityExtension;
+		};
+		D578FB17266BF47F9A597E63 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 83CBB9F71A601CBA00E9B192 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 0472925E8EA73EB1902B38AE;
+			remoteInfo = AivoKeyboard;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		33511F8A0F13FA8E254FC173 /* Embed App Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				61D3C7522F3229F00075CA67 /* AivoLiveActivityExtension.appex in Embed App Extensions */,
+				4B049409E866C8DB51F21543 /* AivoKeyboard.appex in Embed App Extensions */,
+			);
+			name = "Embed App Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		13B07F961A680F5B00A75B9A /* Aivo.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Aivo.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		13B07FB51A68108700A75B9A /* Images.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; name = Images.xcassets; path = Aivo/Images.xcassets; sourceTree = "<group>"; };
+		13B07FB61A68108700A75B9A /* Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; name = Info.plist; path = Aivo/Info.plist; sourceTree = "<group>"; };
+		2A5EE35688A3BBD638EA79DF /* Pods-Aivo.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Aivo.release.xcconfig"; path = "Target Support Files/Pods-Aivo/Pods-Aivo.release.xcconfig"; sourceTree = "<group>"; };
+		3A28988D272A81EF8A65DE69 /* BackgroundAudioRecorder.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = BackgroundAudioRecorder.m; path = Aivo/BackgroundAudioRecorder.m; sourceTree = SOURCE_ROOT; };
+		3B2E33A608645A44D966BBA7 /* SharedDefaultsModule.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = SharedDefaultsModule.swift; path = Aivo/SharedDefaultsModule.swift; sourceTree = SOURCE_ROOT; };
+		514AEF564F14E3E155B1E901 /* libPods-Aivo.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = "libPods-Aivo.a"; sourceTree = BUILT_PRODUCTS_DIR; };
+		613E1FFD2F33B5EB00873389 /* aivo_pro_monthly.storekit */ = {isa = PBXFileReference; lastKnownFileType = text; path = aivo_pro_monthly.storekit; sourceTree = "<group>"; };
+		613E20162F3781E900873389 /* ActionQueueManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ActionQueueManager.swift; sourceTree = "<group>"; };
+		613E20172F3781E900873389 /* DarwinNotificationCenter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DarwinNotificationCenter.swift; sourceTree = "<group>"; };
+		613E201A2F3781FC00873389 /* ActionQueue.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ActionQueue.swift; sourceTree = "<group>"; };
+		613E201B2F3781FC00873389 /* DarwinNotificationCenter 2.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DarwinNotificationCenter 2.swift"; sourceTree = "<group>"; };
+		613E201E2F378E1100873389 /* NativeTranscriptionClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NativeTranscriptionClient.swift; sourceTree = "<group>"; };
+		61D3C73F2F3229EF0075CA67 /* AivoLiveActivityExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = AivoLiveActivityExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		61D3C7402F3229EF0075CA67 /* WidgetKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WidgetKit.framework; path = System/Library/Frameworks/WidgetKit.framework; sourceTree = SDKROOT; };
+		61D3C7422F3229EF0075CA67 /* SwiftUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SwiftUI.framework; path = System/Library/Frameworks/SwiftUI.framework; sourceTree = SDKROOT; };
+		61D3C75A2F3230820075CA67 /* AivoLiveActivityAttributes.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = AivoLiveActivityAttributes.swift; path = Aivo/AivoLiveActivityAttributes.swift; sourceTree = SOURCE_ROOT; };
+		61D3C75B2F3230820075CA67 /* LiveActivityController.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = LiveActivityController.m; path = Aivo/LiveActivityController.m; sourceTree = SOURCE_ROOT; };
+		61D3C75C2F3230820075CA67 /* LiveActivityController.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = LiveActivityController.swift; path = Aivo/LiveActivityController.swift; sourceTree = SOURCE_ROOT; };
+		61D3C7602F3231770075CA67 /* AivoLiveActivityExtension.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = AivoLiveActivityExtension.entitlements; sourceTree = "<group>"; };
+		733BB3A7F662FF37156DD57A /* SharedDefaultsModule.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = SharedDefaultsModule.m; path = Aivo/SharedDefaultsModule.m; sourceTree = SOURCE_ROOT; };
+		81DA263E713BAC8B9CC3E045 /* AivoKeyboard.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = AivoKeyboard.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		948DB05CCED24E9254A1E692 /* ExpoModulesProvider.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ExpoModulesProvider.swift; path = "Pods/Target Support Files/Pods-Aivo/ExpoModulesProvider.swift"; sourceTree = "<group>"; };
+		A22A1887B4551F99157A4265 /* KeyboardViewController.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = KeyboardViewController.swift; path = AivoKeyboard/KeyboardViewController.swift; sourceTree = SOURCE_ROOT; };
+		A2B927C39B5DB9A837A88450 /* Pods-Aivo.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Aivo.debug.xcconfig"; path = "Target Support Files/Pods-Aivo/Pods-Aivo.debug.xcconfig"; sourceTree = "<group>"; };
+		AA286B85B6C04FC6940260E9 /* SplashScreen.storyboard */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.storyboard; name = SplashScreen.storyboard; path = Aivo/SplashScreen.storyboard; sourceTree = "<group>"; };
+		APPMIN002 /* AppMinimize.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = AppMinimize.swift; path = Aivo/AppMinimize.swift; sourceTree = SOURCE_ROOT; };
+		APPMIN004 /* AppMinimize.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = AppMinimize.m; path = Aivo/AppMinimize.m; sourceTree = SOURCE_ROOT; };
+		B721849229837A1AA3922A6D /* Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; name = Info.plist; path = AivoKeyboard/Info.plist; sourceTree = SOURCE_ROOT; };
+		BB2F792C24A3F905000567C9 /* Expo.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; path = Expo.plist; sourceTree = "<group>"; };
+		BB4860967DBAAADF6C232CD8 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
+		DC4139EFD422793233B738EC /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xml; name = PrivacyInfo.xcprivacy; path = Aivo/PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		ED297162215061F000B7C4FE /* JavaScriptCore.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = JavaScriptCore.framework; path = System/Library/Frameworks/JavaScriptCore.framework; sourceTree = SDKROOT; };
+		ED944C5F4CE27E72F27DF828 /* BackgroundAudioRecorder.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = BackgroundAudioRecorder.swift; path = Aivo/BackgroundAudioRecorder.swift; sourceTree = SOURCE_ROOT; };
+		F11748412D0307B40044C1D9 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AppDelegate.swift; path = Aivo/AppDelegate.swift; sourceTree = "<group>"; };
+		F11748442D0722820044C1D9 /* Aivo-Bridging-Header.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = "Aivo-Bridging-Header.h"; path = "Aivo/Aivo-Bridging-Header.h"; sourceTree = "<group>"; };
+		F424C09087B92CE4FCC1D3DC /* AivoKeyboard.entitlements */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.entitlements; name = AivoKeyboard.entitlements; path = AivoKeyboard/AivoKeyboard.entitlements; sourceTree = SOURCE_ROOT; };
+		SAFEKVC001 /* SafeKVC.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SafeKVC.h; path = AivoKeyboard/SafeKVC.h; sourceTree = SOURCE_ROOT; };
+		SAFEKVC002 /* SafeKVC.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = SafeKVC.m; path = AivoKeyboard/SafeKVC.m; sourceTree = SOURCE_ROOT; };
+		SAFEKVC003 /* AivoKeyboard-Bridging-Header.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "AivoKeyboard-Bridging-Header.h"; path = "AivoKeyboard/AivoKeyboard-Bridging-Header.h"; sourceTree = SOURCE_ROOT; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		61D3C7552F3229F00075CA67 /* PBXFileSystemSynchronizedBuildFileExceptionSet */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 61D3C73E2F3229EF0075CA67 /* AivoLiveActivityExtension */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		61D3C7442F3229EF0075CA67 /* AivoLiveActivity */ = {isa = PBXFileSystemSynchronizedRootGroup; exceptions = (61D3C7552F3229F00075CA67 /* PBXFileSystemSynchronizedBuildFileExceptionSet */, ); explicitFileTypes = {}; explicitFolders = (); path = AivoLiveActivity; sourceTree = "<group>"; };
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		13B07F8C1A680F5B00A75B9A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D7A0488EBC818823B8D9BB8D /* libPods-Aivo.a in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		61D3C73C2F3229EF0075CA67 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				61D3C7432F3229EF0075CA67 /* SwiftUI.framework in Frameworks */,
+				61D3C7412F3229EF0075CA67 /* WidgetKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A7C827060FD9E06E5DCAF2BD /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B3AF7E758C1E06B64A92989B /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		13B07FAE1A68108700A75B9A /* Aivo */ = {
+			isa = PBXGroup;
+			children = (
+				613E201E2F378E1100873389 /* NativeTranscriptionClient.swift */,
+				613E20162F3781E900873389 /* ActionQueueManager.swift */,
+				613E20172F3781E900873389 /* DarwinNotificationCenter.swift */,
+				61D3C75A2F3230820075CA67 /* AivoLiveActivityAttributes.swift */,
+				61D3C75B2F3230820075CA67 /* LiveActivityController.m */,
+				61D3C75C2F3230820075CA67 /* LiveActivityController.swift */,
+				F11748412D0307B40044C1D9 /* AppDelegate.swift */,
+				F11748442D0722820044C1D9 /* Aivo-Bridging-Header.h */,
+				BB2F792B24A3F905000567C9 /* Supporting */,
+				13B07FB51A68108700A75B9A /* Images.xcassets */,
+				13B07FB61A68108700A75B9A /* Info.plist */,
+				AA286B85B6C04FC6940260E9 /* SplashScreen.storyboard */,
+				DC4139EFD422793233B738EC /* PrivacyInfo.xcprivacy */,
+				ED944C5F4CE27E72F27DF828 /* BackgroundAudioRecorder.swift */,
+				3A28988D272A81EF8A65DE69 /* BackgroundAudioRecorder.m */,
+				3B2E33A608645A44D966BBA7 /* SharedDefaultsModule.swift */,
+				APPMIN002 /* AppMinimize.swift */,
+				APPMIN004 /* AppMinimize.m */,
+				733BB3A7F662FF37156DD57A /* SharedDefaultsModule.m */,
+			);
+			name = Aivo;
+			sourceTree = "<group>";
+		};
+		2D16E6871FA4F8E400B85C8A /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				ED297162215061F000B7C4FE /* JavaScriptCore.framework */,
+				AFCFA9CA5F6F6020D0DE113E /* iOS */,
+				514AEF564F14E3E155B1E901 /* libPods-Aivo.a */,
+				61D3C7402F3229EF0075CA67 /* WidgetKit.framework */,
+				61D3C7422F3229EF0075CA67 /* SwiftUI.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		6CDE8B72918689A4712C40E5 /* AivoKeyboard */ = {
+			isa = PBXGroup;
+			children = (
+				613E201A2F3781FC00873389 /* ActionQueue.swift */,
+				613E201B2F3781FC00873389 /* DarwinNotificationCenter 2.swift */,
+				A22A1887B4551F99157A4265 /* KeyboardViewController.swift */,
+				SAFEKVC001 /* SafeKVC.h */,
+				SAFEKVC002 /* SafeKVC.m */,
+				SAFEKVC003 /* AivoKeyboard-Bridging-Header.h */,
+				B721849229837A1AA3922A6D /* Info.plist */,
+				F424C09087B92CE4FCC1D3DC /* AivoKeyboard.entitlements */,
+			);
+			name = AivoKeyboard;
+			sourceTree = "<group>";
+		};
+		71ACF75E06E6D5BF34234693 /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				A2B927C39B5DB9A837A88450 /* Pods-Aivo.debug.xcconfig */,
+				2A5EE35688A3BBD638EA79DF /* Pods-Aivo.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
+		832341AE1AAA6A7D00B99B32 /* Libraries */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Libraries;
+			sourceTree = "<group>";
+		};
+		83CBB9F61A601CBA00E9B192 = {
+			isa = PBXGroup;
+			children = (
+				613E1FFD2F33B5EB00873389 /* aivo_pro_monthly.storekit */,
+				61D3C7602F3231770075CA67 /* AivoLiveActivityExtension.entitlements */,
+				13B07FAE1A68108700A75B9A /* Aivo */,
+				832341AE1AAA6A7D00B99B32 /* Libraries */,
+				61D3C7442F3229EF0075CA67 /* AivoLiveActivity */,
+				83CBBA001A601CBA00E9B192 /* Products */,
+				2D16E6871FA4F8E400B85C8A /* Frameworks */,
+				71ACF75E06E6D5BF34234693 /* Pods */,
+				FFAED9893D3BCB583683BFD6 /* ExpoModulesProviders */,
+				6CDE8B72918689A4712C40E5 /* AivoKeyboard */,
+			);
+			indentWidth = 2;
+			sourceTree = "<group>";
+			tabWidth = 2;
+			usesTabs = 0;
+		};
+		83CBBA001A601CBA00E9B192 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				13B07F961A680F5B00A75B9A /* Aivo.app */,
+				81DA263E713BAC8B9CC3E045 /* AivoKeyboard.appex */,
+				61D3C73F2F3229EF0075CA67 /* AivoLiveActivityExtension.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		9862EE6C59F20412CFCEF1D3 /* Aivo */ = {
+			isa = PBXGroup;
+			children = (
+				948DB05CCED24E9254A1E692 /* ExpoModulesProvider.swift */,
+			);
+			name = Aivo;
+			sourceTree = "<group>";
+		};
+		AFCFA9CA5F6F6020D0DE113E /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				BB4860967DBAAADF6C232CD8 /* Foundation.framework */,
+			);
+			name = iOS;
+			sourceTree = "<group>";
+		};
+		BB2F792B24A3F905000567C9 /* Supporting */ = {
+			isa = PBXGroup;
+			children = (
+				BB2F792C24A3F905000567C9 /* Expo.plist */,
+			);
+			name = Supporting;
+			path = Aivo/Supporting;
+			sourceTree = "<group>";
+		};
+		FFAED9893D3BCB583683BFD6 /* ExpoModulesProviders */ = {
+			isa = PBXGroup;
+			children = (
+				9862EE6C59F20412CFCEF1D3 /* Aivo */,
+			);
+			name = ExpoModulesProviders;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		0472925E8EA73EB1902B38AE /* AivoKeyboard */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8895DC2A2528FCD02F263292 /* Build configuration list for PBXNativeTarget "AivoKeyboard" */;
+			buildPhases = (
+				ED42D1A0949EB7003ABAAD0F /* Sources */,
+				A7C827060FD9E06E5DCAF2BD /* Frameworks */,
+				069DEBC70083A06C06EA45FB /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = AivoKeyboard;
+			productName = AivoKeyboard;
+			productReference = 81DA263E713BAC8B9CC3E045 /* AivoKeyboard.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		13B07F861A680F5B00A75B9A /* Aivo */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 13B07F931A680F5B00A75B9A /* Build configuration list for PBXNativeTarget "Aivo" */;
+			buildPhases = (
+				78A9962B436851493F8B60D0 /* [CP] Check Pods Manifest.lock */,
+				AF33C108BEF6E5C7DF5F6B77 /* [Expo] Configure project */,
+				13B07F871A680F5B00A75B9A /* Sources */,
+				13B07F8C1A680F5B00A75B9A /* Frameworks */,
+				13B07F8E1A680F5B00A75B9A /* Resources */,
+				00DD1BFF1BD5951E006B06BC /* Bundle React Native code and images */,
+				33511F8A0F13FA8E254FC173 /* Embed App Extensions */,
+				FCC652A2EB15E1D0996485EA /* [CP] Embed Pods Frameworks */,
+				AD1549D4AFDD84E52CCA43F2 /* [CP] Copy Pods Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				EC549206A40D19D9EA11B77A /* PBXTargetDependency */,
+				61D3C7512F3229F00075CA67 /* PBXTargetDependency */,
+			);
+			name = Aivo;
+			productName = Aivo;
+			productReference = 13B07F961A680F5B00A75B9A /* Aivo.app */;
+			productType = "com.apple.product-type.application";
+		};
+		61D3C73E2F3229EF0075CA67 /* AivoLiveActivityExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 61D3C7562F3229F00075CA67 /* Build configuration list for PBXNativeTarget "AivoLiveActivityExtension" */;
+			buildPhases = (
+				61D3C73B2F3229EF0075CA67 /* Sources */,
+				61D3C73C2F3229EF0075CA67 /* Frameworks */,
+				61D3C73D2F3229EF0075CA67 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				61D3C7442F3229EF0075CA67 /* AivoLiveActivity */,
+			);
+			name = AivoLiveActivityExtension;
+			packageProductDependencies = (
+			);
+			productName = AivoLiveActivityExtension;
+			productReference = 61D3C73F2F3229EF0075CA67 /* AivoLiveActivityExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		83CBB9F71A601CBA00E9B192 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 2620;
+				LastUpgradeCheck = 1130;
+				TargetAttributes = {
+					13B07F861A680F5B00A75B9A = {
+						LastSwiftMigration = 1250;
+					};
+					61D3C73E2F3229EF0075CA67 = {
+						CreatedOnToolsVersion = 26.2;
+					};
+				};
+			};
+			buildConfigurationList = 83CBB9FA1A601CBA00E9B192 /* Build configuration list for PBXProject "Aivo" */;
+			compatibilityVersion = "Xcode 3.2";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 83CBB9F61A601CBA00E9B192;
+			productRefGroup = 83CBBA001A601CBA00E9B192 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				13B07F861A680F5B00A75B9A /* Aivo */,
+				0472925E8EA73EB1902B38AE /* AivoKeyboard */,
+				61D3C73E2F3229EF0075CA67 /* AivoLiveActivityExtension */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		069DEBC70083A06C06EA45FB /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		13B07F8E1A680F5B00A75B9A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BB2F792D24A3F905000567C9 /* Expo.plist in Resources */,
+				13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */,
+				3E461D99554A48A4959DE609 /* SplashScreen.storyboard in Resources */,
+				6F322A485402566961E7F1C8 /* PrivacyInfo.xcprivacy in Resources */,
+				613E1FFF2F33B5EB00873389 /* aivo_pro_monthly.storekit in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		61D3C73D2F3229EF0075CA67 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				613E1FFE2F33B5EB00873389 /* aivo_pro_monthly.storekit in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		00DD1BFF1BD5951E006B06BC /* Bundle React Native code and images */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+				"$(SRCROOT)/.xcode.env",
+				"$(SRCROOT)/.xcode.env.local",
+			);
+			name = "Bundle React Native code and images";
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "if [[ -f \"$PODS_ROOT/../.xcode.env\" ]]; then\n  source \"$PODS_ROOT/../.xcode.env\"\nfi\nif [[ -f \"$PODS_ROOT/../.xcode.env.local\" ]]; then\n  source \"$PODS_ROOT/../.xcode.env.local\"\nfi\n\n# The project root by default is one level up from the ios directory\nexport PROJECT_ROOT=\"$PROJECT_DIR\"/..\n\nif [[ \"$CONFIGURATION\" = *Debug* ]]; then\n  export SKIP_BUNDLING=1\nfi\nif [[ -z \"$ENTRY_FILE\" ]]; then\n  # Set the entry JS file using the bundler's entry resolution.\n  export ENTRY_FILE=\"$(\"$NODE_BINARY\" -e \"require('expo/scripts/resolveAppEntry')\" \"$PROJECT_ROOT\" ios absolute | tail -n 1)\"\nfi\n\nif [[ -z \"$CLI_PATH\" ]]; then\n  # Use Expo CLI\n  export CLI_PATH=\"$(\"$NODE_BINARY\" --print \"require.resolve('@expo/cli', { paths: [require.resolve('expo/package.json')] })\")\"\nfi\nif [[ -z \"$BUNDLE_COMMAND\" ]]; then\n  # Default Expo CLI command for bundling\n  export BUNDLE_COMMAND=\"export:embed\"\nfi\n\n# Source .xcode.env.updates if it exists to allow\n# SKIP_BUNDLING to be unset if needed\nif [[ -f \"$PODS_ROOT/../.xcode.env.updates\" ]]; then\n  source \"$PODS_ROOT/../.xcode.env.updates\"\nfi\n# Source local changes to allow overrides\n# if needed\nif [[ -f \"$PODS_ROOT/../.xcode.env.local\" ]]; then\n  source \"$PODS_ROOT/../.xcode.env.local\"\nfi\n\n`\"$NODE_BINARY\" --print \"require('path').dirname(require.resolve('react-native/package.json')) + '/scripts/react-native-xcode.sh'\"`\n\n";
+		};
+		78A9962B436851493F8B60D0 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-Aivo-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		AD1549D4AFDD84E52CCA43F2 /* [CP] Copy Pods Resources */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-Aivo/Pods-Aivo-resources.sh",
+				"${PODS_CONFIGURATION_BUILD_DIR}/EXConstants/EXConstants.bundle",
+				"${PODS_CONFIGURATION_BUILD_DIR}/EXConstants/ExpoConstants_privacy.bundle",
+				"${PODS_CONFIGURATION_BUILD_DIR}/ExpoFileSystem/ExpoFileSystem_privacy.bundle",
+				"${PODS_CONFIGURATION_BUILD_DIR}/PurchasesHybridCommon/PurchasesHybridCommon.bundle",
+				"${PODS_CONFIGURATION_BUILD_DIR}/RNCAsyncStorage/RNCAsyncStorage_resources.bundle",
+				"${PODS_CONFIGURATION_BUILD_DIR}/React-Core/React-Core_privacy.bundle",
+				"${PODS_CONFIGURATION_BUILD_DIR}/React-cxxreact/React-cxxreact_privacy.bundle",
+				"${PODS_CONFIGURATION_BUILD_DIR}/RevenueCat/RevenueCat.bundle",
+			);
+			name = "[CP] Copy Pods Resources";
+			outputPaths = (
+				"${TARGET_BUILD_DIR}/${UNLOCALIZED_RESOURCES_FOLDER_PATH}/EXConstants.bundle",
+				"${TARGET_BUILD_DIR}/${UNLOCALIZED_RESOURCES_FOLDER_PATH}/ExpoConstants_privacy.bundle",
+				"${TARGET_BUILD_DIR}/${UNLOCALIZED_RESOURCES_FOLDER_PATH}/ExpoFileSystem_privacy.bundle",
+				"${TARGET_BUILD_DIR}/${UNLOCALIZED_RESOURCES_FOLDER_PATH}/PurchasesHybridCommon.bundle",
+				"${TARGET_BUILD_DIR}/${UNLOCALIZED_RESOURCES_FOLDER_PATH}/RNCAsyncStorage_resources.bundle",
+				"${TARGET_BUILD_DIR}/${UNLOCALIZED_RESOURCES_FOLDER_PATH}/React-Core_privacy.bundle",
+				"${TARGET_BUILD_DIR}/${UNLOCALIZED_RESOURCES_FOLDER_PATH}/React-cxxreact_privacy.bundle",
+				"${TARGET_BUILD_DIR}/${UNLOCALIZED_RESOURCES_FOLDER_PATH}/RevenueCat.bundle",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-Aivo/Pods-Aivo-resources.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		AF33C108BEF6E5C7DF5F6B77 /* [Expo] Configure project */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"$(SRCROOT)/.xcode.env",
+				"$(SRCROOT)/.xcode.env.local",
+				"$(SRCROOT)/Aivo/Aivo.entitlements",
+				"$(SRCROOT)/Pods/Target Support Files/Pods-Aivo/expo-configure-project.sh",
+			);
+			name = "[Expo] Configure project";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(SRCROOT)/Pods/Target Support Files/Pods-Aivo/ExpoModulesProvider.swift",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "# This script configures Expo modules and generates the modules provider file.\nbash -l -c \"./Pods/Target\\ Support\\ Files/Pods-Aivo/expo-configure-project.sh\"\n";
+		};
+		FCC652A2EB15E1D0996485EA /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-Aivo/Pods-Aivo-frameworks.sh",
+				"${PODS_XCFRAMEWORKS_BUILD_DIR}/React-Core-prebuilt/React.framework/React",
+				"${PODS_XCFRAMEWORKS_BUILD_DIR}/ReactNativeDependencies/ReactNativeDependencies.framework/ReactNativeDependencies",
+				"${PODS_XCFRAMEWORKS_BUILD_DIR}/hermes-engine/Pre-built/hermes.framework/hermes",
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputPaths = (
+				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/React.framework",
+				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/ReactNativeDependencies.framework",
+				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/hermes.framework",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-Aivo/Pods-Aivo-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		13B07F871A680F5B00A75B9A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F11748422D0307B40044C1D9 /* AppDelegate.swift in Sources */,
+				BE7781A8DE2423CAD6D6E07B /* ExpoModulesProvider.swift in Sources */,
+				613E201F2F378E1100873389 /* NativeTranscriptionClient.swift in Sources */,
+				266717B1D55829BD2A76260F /* BackgroundAudioRecorder.swift in Sources */,
+				B84DFFC296CB6AA11D6B50C5 /* BackgroundAudioRecorder.m in Sources */,
+				F3D2CD6274BAF796F43FB6B6 /* SharedDefaultsModule.swift in Sources */,
+				DB58AD68DC8FC52A5F2D0FD5 /* SharedDefaultsModule.m in Sources */,
+				APPMIN001 /* AppMinimize.swift in Sources */,
+				61D3C75D2F3230820075CA67 /* AivoLiveActivityAttributes.swift in Sources */,
+				61D3C75E2F3230820075CA67 /* LiveActivityController.swift in Sources */,
+				61D3C75F2F3230820075CA67 /* LiveActivityController.m in Sources */,
+				APPMIN003 /* AppMinimize.m in Sources */,
+				613E20182F3781E900873389 /* ActionQueueManager.swift in Sources */,
+				613E20192F3781E900873389 /* DarwinNotificationCenter.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		61D3C73B2F3229EF0075CA67 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		ED42D1A0949EB7003ABAAD0F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				42DF02A36C56A27465A722D4 /* KeyboardViewController.swift in Sources */,
+				SAFEKVC004 /* SafeKVC.m in Sources */,
+				613E201C2F3781FC00873389 /* DarwinNotificationCenter 2.swift in Sources */,
+				613E201D2F3781FC00873389 /* ActionQueue.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		61D3C7512F3229F00075CA67 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 61D3C73E2F3229EF0075CA67 /* AivoLiveActivityExtension */;
+			targetProxy = 61D3C7502F3229F00075CA67 /* PBXContainerItemProxy */;
+		};
+		EC549206A40D19D9EA11B77A /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = AivoKeyboard;
+			target = 0472925E8EA73EB1902B38AE /* AivoKeyboard */;
+			targetProxy = D578FB17266BF47F9A597E63 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		13B07F941A680F5B00A75B9A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = A2B927C39B5DB9A837A88450 /* Pods-Aivo.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_ENTITLEMENTS = Aivo/Aivo.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 9FUP8J2WJ8;
+				ENABLE_BITCODE = NO;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"FB_SONARKIT_ENABLED=1",
+				);
+				INFOPLIST_FILE = Aivo/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.1;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-ObjC",
+					"-lc++",
+				);
+				OTHER_SWIFT_FLAGS = "$(inherited) -D EXPO_CONFIGURATION_DEBUG";
+				PRODUCT_BUNDLE_IDENTIFIER = com.caroloom.aivo;
+				PRODUCT_NAME = Aivo;
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_OBJC_BRIDGING_HEADER = "Aivo/Aivo-Bridging-Header.h";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				VERSIONING_SYSTEM = "apple-generic";
+			};
+			name = Debug;
+		};
+		13B07F951A680F5B00A75B9A /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 2A5EE35688A3BBD638EA79DF /* Pods-Aivo.release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_ENTITLEMENTS = Aivo/Aivo.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 9FUP8J2WJ8;
+				INFOPLIST_FILE = Aivo/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.1;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-ObjC",
+					"-lc++",
+				);
+				OTHER_SWIFT_FLAGS = "$(inherited) -D EXPO_CONFIGURATION_RELEASE";
+				PRODUCT_BUNDLE_IDENTIFIER = com.caroloom.aivo;
+				PRODUCT_NAME = Aivo;
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_OBJC_BRIDGING_HEADER = "Aivo/Aivo-Bridging-Header.h";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				VERSIONING_SYSTEM = "apple-generic";
+			};
+			name = Release;
+		};
+		1B455C31BB120BF4993F2486 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_ENTITLEMENTS = AivoKeyboard/AivoKeyboard.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 9FUP8J2WJ8;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = AivoKeyboard/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.1;
+				MARKETING_VERSION = 1.0;
+				OTHER_SWIFT_FLAGS = "$(inherited) -D EXPO_CONFIGURATION_DEBUG";
+				PRODUCT_BUNDLE_IDENTIFIER = com.caroloom.aivo.keyboard;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OBJC_BRIDGING_HEADER = "AivoKeyboard/AivoKeyboard-Bridging-Header.h";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		4A26966958078CD0DD2E5A9D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_ENTITLEMENTS = AivoKeyboard/AivoKeyboard.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 9FUP8J2WJ8;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = AivoKeyboard/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.1;
+				MARKETING_VERSION = 1.0;
+				OTHER_SWIFT_FLAGS = "$(inherited) -D EXPO_CONFIGURATION_RELEASE";
+				PRODUCT_BUNDLE_IDENTIFIER = com.caroloom.aivo.keyboard;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OBJC_BRIDGING_HEADER = "AivoKeyboard/AivoKeyboard-Bridging-Header.h";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		61D3C7532F3229F00075CA67 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CODE_SIGN_ENTITLEMENTS = AivoLiveActivityExtension.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 9FUP8J2WJ8;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = AivoLiveActivity/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = AivoLiveActivity;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.caroloom.aivo.AivoLiveActivity;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		61D3C7542F3229F00075CA67 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CODE_SIGN_ENTITLEMENTS = AivoLiveActivityExtension.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 9FUP8J2WJ8;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = AivoLiveActivity/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = AivoLiveActivity;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MARKETING_VERSION = 1.0;
+				MTL_FAST_MATH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.caroloom.aivo.AivoLiveActivity;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		83CBBA201A601CBA00E9B192 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "c++20";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				COPY_PHASE_STRIP = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu99;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.1;
+				LD_RUNPATH_SEARCH_PATHS = (
+					/usr/lib/swift,
+					"$(inherited)",
+				);
+				LIBRARY_SEARCH_PATHS = "$(SDKROOT)/usr/lib/swift\"$(inherited)\"";
+				MTL_ENABLE_DEBUG_INFO = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				REACT_NATIVE_PATH = "${PODS_ROOT}/../../node_modules/react-native";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) DEBUG";
+				SWIFT_ENABLE_EXPLICIT_MODULES = NO;
+				USE_HERMES = true;
+			};
+			name = Debug;
+		};
+		83CBBA211A601CBA00E9B192 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "c++20";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				COPY_PHASE_STRIP = YES;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu99;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.1;
+				LD_RUNPATH_SEARCH_PATHS = (
+					/usr/lib/swift,
+					"$(inherited)",
+				);
+				LIBRARY_SEARCH_PATHS = "$(SDKROOT)/usr/lib/swift\"$(inherited)\"";
+				MTL_ENABLE_DEBUG_INFO = NO;
+				REACT_NATIVE_PATH = "${PODS_ROOT}/../../node_modules/react-native";
+				SDKROOT = iphoneos;
+				SWIFT_ENABLE_EXPLICIT_MODULES = NO;
+				USE_HERMES = true;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		13B07F931A680F5B00A75B9A /* Build configuration list for PBXNativeTarget "Aivo" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				13B07F941A680F5B00A75B9A /* Debug */,
+				13B07F951A680F5B00A75B9A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		61D3C7562F3229F00075CA67 /* Build configuration list for PBXNativeTarget "AivoLiveActivityExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				61D3C7532F3229F00075CA67 /* Debug */,
+				61D3C7542F3229F00075CA67 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		83CBB9FA1A601CBA00E9B192 /* Build configuration list for PBXProject "Aivo" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				83CBBA201A601CBA00E9B192 /* Debug */,
+				83CBBA211A601CBA00E9B192 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		8895DC2A2528FCD02F263292 /* Build configuration list for PBXNativeTarget "AivoKeyboard" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4A26966958078CD0DD2E5A9D /* Release */,
+				1B455C31BB120BF4993F2486 /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 83CBB9F71A601CBA00E9B192 /* Project object */;
+}
